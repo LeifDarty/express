@@ -7,7 +7,7 @@
 
 **Fast, unopinionated, minimalist web framework for [Node.js](https://nodejs.org).**
 
-## Table of contents
+##  of contents
 
 - [Installation](#installation)
 - [Features](#features)
